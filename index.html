@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201711">
+  <meta name="description" content="청주 사직대로 솥뚜껑 삼겹살. 좋은 고기는 복잡한 양념보다 불판 위에서 증명됩니다. 직접 구워드리는 숙성육과 정겨운 한 끼.">
+  <title>솥뚜껑 삼겹살 | 청주 사직동 고기집</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="솥뚜껑 삼겹살 홈">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 35c2-14 12-22 24-22s22 8 24 22H8Z"/><path d="M5 37h54M17 44h30M25 51h14M32 13V7M18 17l-4-5m32 5 4-5"/></svg></span>
+      <span><b>솥뚜껑</b><small>SAMGYEOPSAL · CHEONGJU</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="주요 메뉴"><a href="#story">우리 가게</a><a href="#menu">메뉴</a><a href="#visit">오시는 길</a><a class="nav-reserve" href="#reservation">온라인 예약 <span>↗</span></a><button class="admin-nav" type="button" data-open-admin>관리자</button></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="솥뚜껑 위에서 맛있게 익어가는 삼겹살"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><i></i> 청주 사직동 · 솥뚜껑 한 판의 즐거움</p>
+        <h1>좋은 고기는<br>불판 위에서<br><em>증명됩니다.</em></h1>
+        <p class="hero-copy">복잡한 양념 없이, 좋은 고기와 뜨거운 솥뚜껑.<br>정성껏 구워드리는 동네 삼겹살집입니다.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">메뉴 둘러보기 <span>↓</span></a><a class="button button-quiet" href="#reservation">온라인 예약하기 <span>↗</span></a></div>
+      </div>
+      <div class="hero-note"><span>01</span><b>숙성육의 풍미</b><i></i><b>솥뚜껑의 온기</b><i></i><b>정성스러운 손맛</b></div>
+      <div class="hero-scroll">SCROLL TO TASTE <span>↓</span></div>
+    </section>
+    <section class="reservation section-pad" id="reservation">
+      <div class="section-kicker"><span>05</span> ONLINE RESERVATION</div>
+      <div class="reservation-heading"><h2>편하게 예약하고<br><em>솥뚜껑 앞으로.</em></h2><p>예약 내용을 남겨주시면 확인 후 연락드리겠습니다.<br>예약 확정 전에는 매장으로 확인 부탁드립니다.</p></div>
+      <form id="reservation-form" class="reservation-form">
+        <label>예약자 성명 <input name="r_name" required maxlength="40" autocomplete="name" placeholder="성함을 입력해 주세요"></label>
+        <label>예약일자와 시간 <input name="r_date" type="datetime-local" required></label>
+        <label>방문 인원수 <input name="r_number" type="number" required min="1" max="44" value="1"></label>
+        <label>연락처 <input name="r_tel" type="tel" required maxlength="20" autocomplete="tel" placeholder="010-0000-0000"></label>
+        <label class="form-wide">기타 참고사항 <textarea name="r_content" rows="4" maxlength="500" placeholder="요청사항이 있으면 적어주세요"></textarea></label>
+        <button class="button button-dark form-wide" type="submit">예약 신청하기 <span>↗</span></button>
+        <p class="form-message form-wide" role="status"></p>
+      </form>
+    </section>
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker"><span>01</span> OUR TABLE</div>
+      <div class="intro-grid"><h2>오늘도 솥뚜껑 위에<br><em>좋은 한 끼</em>를 올립니다.</h2><div class="intro-text"><p>잘 고른 고기는 그 자체로 충분히 맛있습니다. 뜨겁게 달군 솥뚜껑에 고기를 올리고, 가장 맛있는 순간을 놓치지 않도록 직접 구워드립니다.</p><p>친구와의 저녁, 가족 외식, 동료들과의 회식까지. 사직동에서 편하게 들러 맛있게 즐겨주세요.</p><a class="text-link" href="#visit">우리 가게 찾아오기 <span>↗</span></a></div></div>
+      <div class="promise-row"><article><span>01 / MEAT</span><h3>좋은 고기, 제대로</h3><p>숙성육의 고소한 풍미와<br>탄탄한 식감을 즐겨보세요.</p></article><article><span>02 / GRILL</span><h3>가장 맛있게 구워드려요</h3><p>불 조절부터 먹기 좋은 한 점까지<br>직원의 손길로 정성껏 굽습니다.</p></article><article><span>03 / TOGETHER</span><h3>함께라 더 즐거운 식사</h3><p>흥겨운 저녁 모임도, 가족 외식도<br>편안하게 머물다 가세요.</p></article></div>
+    </section>
+    <section class="menu-section section-pad" id="menu">
+      <div class="menu-heading"><div><div class="section-kicker"><span>02</span> OUR MENU</div><h2>솥뚜껑 위에서 만나는<br><em>맛있는 순간</em></h2></div><p>좋은 고기 한 점에 잘 어울리는<br>식사와 곁들임을 준비했습니다.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="메뉴 종류"><button class="menu-tab active" role="tab" aria-selected="true" data-category="meat">구이 메뉴</button><button class="menu-tab" role="tab" aria-selected="false" data-category="meal">식사 메뉴</button><button class="menu-tab" role="tab" aria-selected="false" data-category="drink">주류 · 음료</button></div>
+      <div class="menu-list" aria-live="polite"></div>
+      <p class="menu-footnote">※ 메뉴 및 가격은 매장 상황에 따라 변동될 수 있습니다.</p>
+    </section>
+    <section class="gathering">
+      <div class="gathering-image" role="img" aria-label="솥뚜껑 삼겹살 한 상"></div><div class="gathering-copy"><div class="section-kicker"><span>03</span> COME TOGETHER</div><h2>모임이 있는 날엔<br><em>솥뚜껑 앞으로.</em></h2><p>44석 규모의 편안하고 흥겨운 공간.<br>단체 예약은 전화로 문의해 주세요.</p><a class="button button-light" href="tel:04312341234">단체 예약 문의 <span>↗</span></a></div>
+    </section>
+    <section class="visit section-pad" id="visit">
+      <div class="visit-title"><div class="section-kicker"><span>04</span> FIND US</div><h2>편하게 들러주세요.</h2><p>청주 사직동, 솥뚜껑의 따뜻한 온기를 준비해둘게요.</p></div>
+      <div class="visit-grid"><div class="visit-card"><span class="visit-icon">⌖</span><div><small>ADDRESS</small><p>충북 청주시 서원구 사직대로 109</p><a class="text-link" href="https://map.naver.com/v5/search/충북%20청주시%20서원구%20사직대로%20109" target="_blank" rel="noopener">네이버 지도로 보기 ↗</a></div></div><div class="visit-card"><span class="visit-icon">◷</span><div><small>OPENING HOURS</small><p>매일 11:00 – 21:00</p><p class="muted">월요일 정기 휴무</p></div></div><div class="visit-card"><span class="visit-icon">☎</span><div><small>RESERVATION</small><p>043-1234-1234</p><a class="text-link" href="tel:04312341234">전화 걸기 ↗</a></div></div><div class="visit-card"><span class="visit-icon">♧</span><div><small>SPACE</small><p>총 44석 · 단체 예약 가능</p><p class="muted">주차 정보는 전화로 문의해 주세요.</p></div></div></div>
+      <div class="visit-actions"><a class="button button-dark" href="https://map.naver.com/v5/search/충북%20청주시%20서원구%20사직대로%20109" target="_blank" rel="noopener">네이버 지도 열기 <span>↗</span></a><a class="button button-outline" href="https://www.instagram.com/cjsk1126" target="_blank" rel="noopener">인스타그램 <span>↗</span></a></div>
+    </section>
+  </main>
+  <section class="admin-screen" id="admin-screen" hidden aria-label="관리자 화면">
+    <div class="admin-shell">
+      <div class="admin-top"><a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 64 64"><path d="M8 35c2-14 12-22 24-22s22 8 24 22H8Z"/><path d="M5 37h54M17 44h30M25 51h14M32 13V7M18 17l-4-5m32 5 4-5"/></svg></span><span><b>솥뚜껑</b><small>ADMIN</small></span></a><button type="button" class="button button-outline" data-close-admin>홈페이지로</button></div>
+      <div id="admin-login" class="admin-login"><div class="section-kicker">ADMIN ACCESS</div><h1>관리자 로그인</h1><p>Firebase Authentication에 등록된 관리자 계정으로 로그인하세요.</p><form id="admin-login-form"><label>이메일<input name="email" type="email" required autocomplete="username" placeholder="관리자 이메일"></label><label>비밀번호<input name="password" type="password" required autocomplete="current-password" placeholder="비밀번호"></label><button class="button button-dark" type="submit">로그인 <span>↗</span></button><p class="form-message" role="status"></p></form></div>
+      <div id="admin-dashboard" hidden><div class="admin-title"><div><div class="section-kicker">RESERVATION MANAGEMENT</div><h1>예약 관리</h1></div><button id="admin-logout" class="button button-outline" type="button">로그아웃</button></div><div class="admin-filters"><input id="filter-date" type="date" aria-label="예약일로 필터"><select id="filter-status" aria-label="예약 상태"><option value="">모든 상태</option><option value="r">예약중</option><option value="c">예약취소</option><option value="u">예약사용완료</option></select><input id="filter-search" type="search" placeholder="예약자·연락처 검색" aria-label="예약자 또는 연락처 검색"></div><div id="reservation-results" class="reservation-results" aria-live="polite"></div></div>
+    </div>
+  </section>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 64 64"><path d="M8 35c2-14 12-22 24-22s22 8 24 22H8Z"/><path d="M5 37h54M17 44h30M25 51h14M32 13V7M18 17l-4-5m32 5 4-5"/></svg></span><span><b>솥뚜껑</b><small>SAMGYEOPSAL · CHEONGJU</small></span></a><div class="footer-info">충북 청주시 서원구 사직대로 109<br>043-1234-1234 · 11:00–21:00 · 월요일 휴무</div><a class="back-top" href="#home">맨 위로 ↑</a><small class="copyright">© 2026 솥뚜껑 삼겹살. 좋은 고기는 불판 위에서 증명됩니다.</small></footer>
+  <a class="floating-call" href="tel:04312341234" aria-label="전화 예약">☎ <span>전화 예약</span></a>
+  <a class="floating-home" href="#home" aria-label="홈으로 이동">⌂ <span>홈</span></a>
+  <script type="module" src="firebase-app.js"></script>
+</body>
+</html>
+

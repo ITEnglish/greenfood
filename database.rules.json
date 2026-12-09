@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "reservation": {
+      ".read": "auth != null",
+      "$reservationId": {
+        ".write": "auth != null || (!data.exists() && newData.exists())",
+        ".validate": "newData.hasChildren(['idx', 'r_name', 'r_date', 'rs_date', 'r_number', 'r_tel', 'r_status', 'r_content'])",
+        "idx": { ".validate": "newData.isString() && newData.val() == $reservationId" },
+        "r_name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40" },
+        "r_date": { ".validate": "newData.isString()" },
+        "rs_date": { ".validate": "newData.isString()" },
+        "r_number": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 44" },
+        "r_tel": { ".validate": "newData.isString() && newData.val().length <= 20" },
+        "r_status": { ".validate": "newData.val() == 'r' || (auth != null && (newData.val() == 'c' || newData.val() == 'u'))" },
+        "r_content": { ".validate": "newData.isString() && newData.val().length <= 500" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}
